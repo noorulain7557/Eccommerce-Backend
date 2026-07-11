@@ -2,8 +2,6 @@ import {Routes,Route} from 'react-router-dom'
 import HomePage from './pages/HomePage';
 import About from './pages/About';
 import Contact from './pages/Contact.js';
-import Policy from './pages/Policy.js';
-import Pagenotfound from './pages/Pagenotfound.js';
 import Register from './pages/Auth/Register.js';
 import Login from './pages/Auth/Login.js';
 import Dashboard from './pages/user/Dashboard.js';
@@ -58,8 +56,6 @@ function App() {
         <Route path='/login' element={<Login />} />
         <Route path='/About' element={<About />} />
         <Route path='/Contact' element={<Contact />} />
-        <Route path='/policy' element={<Policy />} />
-        <Route path='*' element={<Pagenotfound />} />
       </Routes>
     
     </>
