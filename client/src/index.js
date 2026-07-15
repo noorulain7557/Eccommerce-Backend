@@ -14,7 +14,7 @@ root.render(
   <AuthProvider>
     <SearchProvider>
       <CartProvider>
-      <BrowserRouter>
+      <BrowserRouter basename="/Ecommerce">
         <App />
       </BrowserRouter>
       </CartProvider>
